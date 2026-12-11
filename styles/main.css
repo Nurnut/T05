@@ -1,0 +1,57 @@
+/* Variabler */
+html {
+  /* farver på hjemmesiden */
+  color-scheme: light;
+  --color-page: light-dark();
+  --color-text: light-dark();
+  --color-: light-dark();
+  --color-: light-dark();
+  --color-: light-dark();
+  --color-: light-dark();
+  --color-: light-dark();
+  --color-: light-dark();
+
+  --space-05: 0.5rem;
+  --space-1: 1rem;
+  --space-2: 2rem;
+  --space-3: 3rem;
+
+  background: var(--color-page);
+  color: var(--color-text);
+  interpolate-size: allow-keywords;
+}
+html.dark {
+  color-scheme: dark;
+}
+.toggle {
+  position: fixed;
+  bottom: 5px;
+  right: 15px;
+  z-index: 1000;
+}
+#theme-toggle {
+  appearance: none;
+  background: var(--color-page);
+  height: var(--space-2);
+  width: 3.5rem;
+  border: 2px solid #4c6f8a;
+  cursor: pointer;
+  border-radius: 9999px;
+}
+#theme-toggle::before {
+  color: #1c1d1d;
+  padding: 2.5px;
+  height: 100%;
+  aspect-ratio: 1;
+  background: var(--color-blue) content-box;
+  border-radius: 50px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#theme-toggle:checked::before {
+  color: #f2f6f7;
+  background-color: #4c6f8a;
+  translate: calc(3.5rem - var(--space-2));
+}
