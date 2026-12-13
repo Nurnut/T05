@@ -1,19 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="da">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <!-- Insæt kode til favocon her -->
-    <!-- Insæt kode til fonts her -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vi tilbyder | MB Auto CPH</title>
-    <meta name="robots" content="noindex, nofollow"><!--ROBOTTER se her -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,700;1,700&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Montserrat:wght@800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@1,500&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MB Auto CPH</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <!--ROBOTTER se her -->
     <link rel="stylesheet" href="./styles/main.css" />
-</head>
-</head>
-<body>
-    <footer>
- <p>© 2024 Min Virksomhed. Alle rettigheder forbeholdes.</p>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <a class="site-logo" href="./"><img src="" alt="MB Auto CPH logo" /></a>
+        <nav class="site-nav">
+          <button popovertarget="menu">
+            <div class="container" onclick="myFunction(this)">
+              <div class="bar1"></div>
+              <div class="bar2"></div>
+              <div class="bar3"></div>
+            </div>
+          </button>
+          <ul class="menu" id="menu" popover>
+            <li><a href="./index.html">FORSIDE</a></li>
+            <li><a href="./vi_tilbyder.html" aria-current="page">VI TILBYDER</a></li>
+            <li><a href="./om_os.html">OM OS</a></li>
+            <li><a href="./kontakt_os.html" class="kontaktknap">KONTAKT OS</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+    <div class="toggle">
+      <label>
+        <span class="visually-hidden"></span>
+        <input id="theme-toggle" type="checkbox">
+      </label>
+    </div>
+    <div class="ringnu">
+      <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap"></a>
+    </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="logo-map">
+          <img class="site-logo" src="" alt="MB Auto CPH logo" />
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2249.8494622905027!2d12.44211277694261!3d55.67421787305529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4652513beb2a1771%3A0x3b927781daace606!2sMB%20Auto%20Cph!5e0!3m2!1sda!2sdk!4v1797193965428!5m2!1sda!2sdk"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+        <a href="https://www.google.com/maps?ll=55.674218,12.444688&z=16&t=m&hl=da&gl=DK&mapclient=embed&cid=4292624794440754694" target="_blank"><div class="footer-links">
+          <h4>Adresse</h4>
+          <p>
+            MB Auto CPH <br>
+            Nyholms Allé 30A <br>
+            2610 Rødovre
+          </p>
+        </div></a>
+        <div class="footer-links">
+          <h4>Åbeningstider</h4>
+          <p>Mandag – Fredag: 08:30-16:30 <br>Lørdag: 10:00-14:00 <br>Søndag: Lukket</p>
+        </div>
+        <div class="footer-links">
+          <a href="./kontakt_os.html" class="footer-links"><h4>Kontakt os</a></h4>
+          <a href="tel:+4526311408"><p>Tlf: +45 2631 1408</p></a>
+          <a href="mailto:kontakt@mbautocph.dk"><p>kontakt@mbautocph.dk</p></a>
+          <p>CVR: 41105585</p>
+        </div>
+        <p>©2026 Min Virksomhed. Alle rettigheder forbeholdes.</p>
+      </div>
     </footer>
-</body>
-<script src="js/login.js"></script>
+    <script src="javascript/login.js"></script>
+  </body>
 </html>
