@@ -114,6 +114,9 @@ window.addEventListener("load", () => {
     document.body.prepend(div);
   }
 });
+function myFunction(x) {
+  x.classList.toggle("change");
+}
 
 // dark mode
 // const html = document.querySelector("html");
