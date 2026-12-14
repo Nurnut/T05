@@ -1,0 +1,9 @@
+.hero-vid {
+  pointer-events: none;
+  grid-column: 1 / -1;
+  overflow: hidden;
+  height: 810px;
+  margin-top: -4rem;
+  filter: brightness(40%);
+  z-index: -1;
+}
