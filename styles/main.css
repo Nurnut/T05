@@ -326,4 +326,5 @@ button {
   display: inline;
   border: 3px solid;
   border-radius: 18px;
+  cursor: pointer;
 }
