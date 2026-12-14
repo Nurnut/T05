@@ -326,7 +326,7 @@ main > * {
 }
 button {
   padding: 8px 20px;
-  display: block;
+  display: inline;
   border: 3px solid;
   border-radius: 18px;
 }
