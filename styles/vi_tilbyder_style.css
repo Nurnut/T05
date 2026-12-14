@@ -52,3 +52,17 @@ interpolate-size: allow-keywords;
 summary:hover p {
   height: auto;
 }
+
+@media screen and (max-width: 700px) {
+    
+}
+/* .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+} */
