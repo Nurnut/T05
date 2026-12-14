@@ -11,3 +11,23 @@
     object-fit: cover;
     display: block;
 }
+
+.ydelser {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    margin-top: 2rem;
+}
+.ybox{
+    background-color:var(--color-lightlightblue);
+    margin: 1rem;
+    padding:7px 10px;
+    border-radius: 5px;
+}
+.ekstrabillede{
+    width: 100%;
+    height: 490px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+      border-radius: 5px;
+}
