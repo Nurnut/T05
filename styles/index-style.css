@@ -7,3 +7,7 @@
   filter: brightness(40%);
   z-index: -1;
 }
+.heroknap {
+  background-color: var(--color-lightblue);
+  border-color: var(--color-darklightblue);
+}
