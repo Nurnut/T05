@@ -31,3 +31,24 @@
     margin-bottom: 1rem;
       border-radius: 5px;
 }
+
+.sermi{
+  /* Gør det muligt at animere til indholdets naturlige størrelse her. */
+interpolate-size: allow-keywords;
+}
+
+::details-content {
+  height: 0;
+  /* Skjul indhold, der rager ud, og tilføj overgangen her. */
+  overflow: clip;
+  transition: 0.3s;
+  transition-behavior: allow-discrete;
+}
+
+:open::details-content {
+  /* Dette er indholdets højde, når sektionen er åben. */
+  height: auto;
+}
+summary:hover p {
+  height: auto;
+}
