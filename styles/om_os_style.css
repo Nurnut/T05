@@ -68,10 +68,28 @@
 }
 
 /* video sektion */
-.video-container {
-  position: relative;
+.video-sektion {
+  max-width: 800px;
+  margin: var(--space-3) auto;
+  padding: 0 15px;
+  text-align: center;
+  .pstor {
+    color: var(--color-bluegray);
+  }
+}
+
+.video-boks {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-boks iframe {
   width: 100%;
   height: 100%;
+  border: none;
+  display: block;
 }
 
 /* Børsen Gazelle */
