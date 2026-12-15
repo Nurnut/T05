@@ -66,3 +66,47 @@ summary:hover p {
     gap: 20px;
     flex-wrap: wrap;
 } */
+
+.sermi{
+  display:flex;
+    justify-content:space-between;
+    gap:40px;
+    background:#363d70;
+    border-radius:15px;
+    padding:30px;
+    color:white;
+    max-width:1000px;
+}
+
+.text-box{
+    flex:1;
+}
+
+.accordion-box{
+    width:350px;
+}
+
+details{
+    background:#f4f4f4;
+    color:black;
+    border-radius:10px;
+    margin-bottom:15px;
+    overflow:hidden;
+}
+
+summary{
+    list-style:none;
+    cursor:pointer;
+    padding:20px;
+    font-weight:600;
+}
+
+details p{
+    padding:0 20px 20px;
+    margin:0;
+}
+
+summary::-webkit-details-marker{
+    display:none;
+}
+
