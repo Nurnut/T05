@@ -2,7 +2,13 @@
 <html lang="da">
   <head>
     <meta charset="UTF-8" />
-    <!-- Insæt kode til favocon her -->
+    <link rel="icon" type="image/png" href="indhold/MBauto-favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="indhold/MBauto-favicon/favicon.svg" />
+    <link rel="shortcut icon" href="indhold/MBauto-favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="indhold/MBauto-favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,9 +24,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header" id="op">
       <div class="header-content">
-        <a class="site-logo" href="./"><img src="" alt="MB Auto CPH logo" /></a>
+        <a href="./index.html"><img src="indhold/img/logo.webp" alt="MB Auto CPH logo" class="site-logo" /></a>
         <nav class="site-nav">
           <button popovertarget="menu">
             <div class="container" onclick="myFunction(this)">
@@ -92,7 +98,9 @@
         <div class="ringnu">
           <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap" /></a>
         </div>
-        <section class="spoergsmaal-sektion">
+        <div class="pil-ned"><a href="kontakt_os.html#ned">&#10095;</a></div>
+        <div class="pil-op"><a href="kontakt_os.html#op">&#10094;</a></div>
+        <section class="spoergsmaal-sektion" id="ned">
           <div class="spoergsmaal-container">
             <h2>Har du et spørgsmål?</h2>
             <p class="spoergsmaal-undertekst">Udfyld formularen, så prøver vi at vende tilbage til dig så hurtigt som muligt</p>
@@ -146,7 +154,7 @@
     <footer class="site-footer">
       <div class="footer-content">
         <div class="logo-map">
-          <img class="site-logo" src="" alt="MB Auto CPH logo" />
+          <a href="./index.html"><img src="indhold/img/logo.webp" alt="MB Auto CPH logo" class="site-logo" /></a>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2249.8494622905027!2d12.44211277694261!3d55.67421787305529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4652513beb2a1771%3A0x3b927781daace606!2sMB%20Auto%20Cph!5e0!3m2!1sda!2sdk!4v1797193965428!5m2!1sda!2sdk"
             width="600"

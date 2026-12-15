@@ -202,3 +202,18 @@
 .dot:hover {
   background-color: var(--color-darkblue);
 }
+/* pil op og ned */
+.pil-op {
+  bottom: -194%;
+  a {
+    color: var(--color-sort);
+    font-size: 50px;
+  }
+}
+.pil-ned {
+  bottom: 20px;
+  a {
+    color: var(--color-hvid);
+    font-size: 50px;
+  }
+}

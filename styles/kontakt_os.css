@@ -249,3 +249,18 @@
     max-width: 100%;
   }
 }
+/* pil op og pil ned */
+.pil-op {
+  bottom: -166%;
+  a {
+    color: var(--color-hvid);
+    font-size: 50px;
+  }
+}
+.pil-ned {
+  bottom: -3%;
+  a {
+    color: var(--color-hvid);
+    font-size: 50px;
+  }
+}
