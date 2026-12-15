@@ -71,3 +71,140 @@
   display: block;
   object-fit: cover;
 }
+
+.spoergsmaal-sektion {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: inherit;
+  background-image: url(../indhold/img/kontaktosformularbilled.png);
+  background-size: cover;
+  background-position: center;
+  padding-block: 60px;
+  margin-top: 40px;
+}
+
+.spoergsmaal-container {
+  grid-column: 2;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.spoergsmaal-container h2 {
+  color: var(--color-hvid);
+  margin-bottom: 8px;
+}
+
+.spoergsmaal-undertekst {
+  color: var(--color-hvid);
+  margin-bottom: 30px;
+}
+
+.kontakt-formular {
+  background-color: var(--color-hvid);
+  padding: 35px 40px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.kontakt-formular input[type="text"],
+.kontakt-formular input[type="tel"],
+.kontakt-formular input[type="email"],
+.kontakt-formular textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 4px;
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 15px;
+  background-color: var(--color-lightlightblue); /* #c1d8f3 */
+  color: var(--color-sort);
+}
+
+/* Farven på placeholder-teksten indeni felterne */
+.kontakt-formular input::placeholder,
+.kontakt-formular textarea::placeholder {
+  color: var(--color-bluegray);
+  opacity: 0.9;
+}
+
+.kontakt-formular input:focus,
+.kontakt-formular textarea:focus {
+  outline: 2px solid var(--color-darklightblue);
+}
+
+.kunde-type-boks {
+  background-color: var(--color-lightlightblue);
+  padding: 13px 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 15px;
+  color: var(--color-sort);
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: var(--color-darkblue);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.kontakt-formular .send-knap {
+  align-self: center;
+  background-color: var(--color-lightblue);
+  color: var(--color-hvid);
+  border: none;
+  border-radius: 6px;
+  padding: 10px 45px;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.kontakt-formular .send-knap:hover {
+  background-color: var(--color-darklightblue);
+}
+
+@media (max-width: 600px) {
+  .kontakt-formular {
+    padding: 25px 20px;
+  }
+}
+.bekraeftelse-besked {
+  background-color: var(--color-lightlightblue);
+  color: var(--color-darkblue);
+  padding: 12px 16px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.kontakt-formular input:-webkit-autofill,
+.kontakt-formular input:-webkit-autofill:hover,
+.kontakt-formular input:-webkit-autofill:focus,
+.kontakt-formular input:-webkit-autofill:active {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0c111b !important;
+  box-shadow: inset 0 0 20px 20px #c1d8f3 !important;
+  background-color: #c1d8f3 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}

@@ -92,6 +92,61 @@
         <div class="ringnu">
           <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap" /></a>
         </div>
+        <section class="spoergsmaal-sektion">
+          <div class="spoergsmaal-container">
+            <h2>Har du et spørgsmål?</h2>
+            <p class="spoergsmaal-undertekst">Udfyld formularen, så prøver vi at vende tilbage til dig så hurtigt som muligt</p>
+
+            <form class="kontakt-formular">
+              <!-- Kun bogstaver og mellemrum tilladt i navn -->
+              <input type="text" name="navn" placeholder="Navn" required />
+
+              <!-- Kun tal, plus og mellemrum tilladt i telefonnummer -->
+              <input type="tel" name="telefon" placeholder="Telefonnummer" required />
+              <!-- Lyseblå boks omkring radioknapperne -->
+              <div class="kunde-type-boks">
+                <label class="radio-label">
+                  <input type="radio" name="kundetype" value="privat" checked />
+                  Privat kunde
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="kundetype" value="erhverv" />
+                  Erhvervskunde
+                </label>
+              </div>
+
+              <input type="email" name="email" placeholder="E-mail" required />
+
+              <input type="text" name="emne" placeholder="Emne" required />
+
+              <textarea name="besked" rows="5" placeholder="Besked" required></textarea>
+
+              <button type="submit" class="send-knap">Send</button>
+              <p id="bekraeftelse" class="bekraeftelse-besked" hidden>Tak for din besked! Vi vender tilbage til dig hurtigst muligt.</p>
+            </form>
+          </div>
+        </section>
+        <script>
+          document.querySelector('input[name="navn"]').addEventListener("input", function () {
+            this.value = this.value.replace(/[^A-Za-zÆØÅæøå\s\-]/g, "");
+          });
+
+          document.querySelector('input[name="telefon"]').addEventListener("input", function () {
+            this.value = this.value.replace(/[^0-9\s\+\-]/g, "");
+          });
+
+          document.querySelector(".kontakt-formular").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            // Her kan du tilføje kode til at sende formularen via AJAX eller en anden metode
+
+            // Vis bekræftelsesbeskeden
+            document.getElementById("bekraeftelse").hidden = false;
+
+            // Nulstil formularen
+            this.reset();
+          });
+        </script>
       </body>
     </main>
 
