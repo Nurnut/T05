@@ -299,10 +299,10 @@ main > * {
   transition: 0.3s;
 }
 .menu a:not(.kontaktknap)[aria-current="page"] {
-  border-bottom-color: var(--color-hvid);
+  border-bottom-color: var(--color-darkcta);
 }
 .menu a:not(.kontaktknap):hover {
-  border-bottom: 3px solid var(--color-hvid);
+  border-bottom: 3px solid var(--color-darkcta);
 }
 .kontaktknap {
   padding: 8px 20px;
@@ -327,4 +327,5 @@ button {
   border: 3px solid;
   border-radius: 18px;
   cursor: pointer;
+  filter: drop-shadow(4px 4px #0c111b25);
 }
