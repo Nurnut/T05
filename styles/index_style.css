@@ -1,0 +1,37 @@
+.hero-vid {
+  pointer-events: none;
+  grid-column: 1 / -1;
+  overflow: hidden;
+  height: 810px;
+  margin-top: -4rem;
+  filter: saturate(170%) brightness(50%);
+  z-index: -1;
+}
+.heroknap {
+  background-color: var(--color-lightblue);
+  border-color: var(--color-darklightblue);
+}
+.heroknap:hover {
+  background-color: var(--color-darklightblue);
+}
+.hero-text {
+  position: absolute;
+  display: block;
+  top: 60%;
+  left: 8%;
+  transform: (-110%, 15%);
+  z-index: 1;
+  h1,
+  h2 {
+    color: var(--color-hvid);
+  }
+  p {
+    color: var(--color-lightlightblue);
+  }
+  h1 {
+    margin-bottom: -1rem;
+  }
+  h2 {
+    margin-bottom: var(--space-1);
+  }
+}
