@@ -98,12 +98,9 @@
             <p class="spoergsmaal-undertekst">Udfyld formularen, så prøver vi at vende tilbage til dig så hurtigt som muligt</p>
 
             <form class="kontakt-formular">
-              <!-- Kun bogstaver og mellemrum tilladt i navn -->
               <input type="text" name="navn" placeholder="Navn" required />
 
-              <!-- Kun tal, plus og mellemrum tilladt i telefonnummer -->
               <input type="tel" name="telefon" placeholder="Telefonnummer" required />
-              <!-- Lyseblå boks omkring radioknapperne -->
               <div class="kunde-type-boks">
                 <label class="radio-label">
                   <input type="radio" name="kundetype" value="privat" checked />
@@ -138,12 +135,8 @@
           document.querySelector(".kontakt-formular").addEventListener("submit", function (event) {
             event.preventDefault();
 
-            // Her kan du tilføje kode til at sende formularen via AJAX eller en anden metode
-
-            // Vis bekræftelsesbeskeden
             document.getElementById("bekraeftelse").hidden = false;
 
-            // Nulstil formularen
             this.reset();
           });
         </script>
