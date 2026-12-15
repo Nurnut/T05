@@ -3,7 +3,7 @@
   pointer-events: none;
   grid-column: 1 / -1;
   overflow: hidden;
-  height: 810px;
+  height: 780px;
   margin-top: -4rem;
   filter: saturate(170%) brightness(50%);
   z-index: -1;
@@ -81,4 +81,28 @@
 }
 .eller-knap:hover {
   background-color: var(--color-darkcta);
+}
+/* sermi forside sektion */
+.sermi-sektion {
+  margin: var(--space-3) 0;
+  grid-column: 1 / -1;
+  background-color: var(--color-bluegray);
+  div {
+    text-align: center;
+    margin: 45px 5rem;
+    h2,
+    p {
+      color: var(--color-hvid);
+    }
+    .sbutton {
+      margin-top: 25px;
+      background-color: var(--color-lightlightblue);
+      border: none;
+      font-size: 16px;
+      padding: 10px 40px;
+    }
+    a {
+      color: var(--color-sort);
+    }
+  }
 }
