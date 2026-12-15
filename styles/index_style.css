@@ -125,7 +125,7 @@
   flex-direction: column;
   align-items: baseline;
   .ptal {
-    font-family: "Montserrat", sans-serif;
+    font-family: "Geom", sans-serif;
     font-size: 96px;
   }
   img {
@@ -142,4 +142,61 @@
   button:hover {
     background-color: var(--color-darklightblue);
   }
+}
+/* selve anmeldelser carusellen */
+.anmeldelse-carosel {
+  margin-top: var(--space-2);
+  a {
+    color: var(--color-normtext);
+  }
+  img {
+    height: 45px;
+    padding-top: 10px;
+  }
+}
+.an {
+  border: 3px solid var(--color-darklightblue);
+  border-radius: 15px;
+  padding: 20px;
+  height: auto;
+}
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 260%;
+  right: 52%;
+  width: auto;
+  color: var(--color-darkblue);
+  font-weight: bold;
+  font-size: 40px;
+  transition: 0.3s ease;
+  user-select: none;
+  z-index: 100;
+}
+.next {
+  right: 8%;
+  border-radius: 50px;
+}
+.prev:hover,
+.next:hover {
+  color: var(--color-darklightblue);
+}
+.dots {
+  margin-top: -3rem;
+  text-align: center;
+}
+.dot {
+  cursor: pointer;
+  height: 10px;
+  width: 10px;
+  margin: 0 2px;
+  background-color: var(--color-darklightblue);
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+.active,
+.dot:hover {
+  background-color: var(--color-darkblue);
 }
