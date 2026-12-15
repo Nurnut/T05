@@ -4,7 +4,7 @@
   grid-column: 1 / -1;
   overflow: hidden;
   height: 780px;
-  margin-top: -4rem;
+  margin-top: -3rem;
   filter: saturate(170%) brightness(50%);
   z-index: -1;
 }
@@ -101,8 +101,104 @@
       font-size: 16px;
       padding: 10px 40px;
     }
+    .sbutton:hover {
+      background-color: var(--color-darklightblue);
+    }
     a {
       color: var(--color-sort);
     }
   }
+}
+/* anmeldelser sektion */
+.an-sektion {
+  margin: var(--space-2) var(--space-3);
+  .pstor {
+    color: var(--color-bluegray);
+  }
+}
+.an-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.stjerner {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  .ptal {
+    font-family: "Geom", sans-serif;
+    font-size: 96px;
+  }
+  img {
+    display: block;
+    height: 70px;
+    width: auto;
+    object-fit: cover;
+  }
+  button {
+    background-color: var(--color-lightblue);
+    border-color: var(--color-darklightblue);
+    margin: var(--space-2) 0;
+  }
+  button:hover {
+    background-color: var(--color-darklightblue);
+  }
+}
+/* selve anmeldelser carusellen */
+.anmeldelse-carosel {
+  margin-top: var(--space-2);
+  a {
+    color: var(--color-normtext);
+  }
+  img {
+    height: 45px;
+    padding-top: 10px;
+  }
+}
+.an {
+  border: 3px solid var(--color-darklightblue);
+  border-radius: 15px;
+  padding: 20px;
+  height: auto;
+}
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 260%;
+  right: 52%;
+  width: auto;
+  color: var(--color-darkblue);
+  opacity: 0.8;
+  font-weight: bold;
+  font-size: 40px;
+  transition: 0.3s ease;
+  user-select: none;
+  z-index: 100;
+}
+.next {
+  right: 8%;
+  border-radius: 50px;
+}
+.prev:hover,
+.next:hover {
+  color: var(--color-darklightblue);
+  opacity: 1;
+}
+.dots {
+  margin-top: -3rem;
+  text-align: center;
+}
+.dot {
+  cursor: pointer;
+  height: 10px;
+  width: 10px;
+  margin: 0 2px;
+  background-color: var(--color-darklightblue);
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+.active,
+.dot:hover {
+  background-color: var(--color-darkblue);
 }
