@@ -18,7 +18,7 @@
 .hvem-er-vi {
   margin: var(--space-3) 0 var(--space-05);
   .pstor {
-    color: var(--color-bluegray);
+    color: var(--color-pstorbg);
   }
 }
 
@@ -96,7 +96,7 @@
 }
 div {
   .pstor {
-    color: var(--color-bluegray);
+    color: var(--color-pstorbg);
     margin-bottom: var(--space-1);
     max-width: 200ch;
   }

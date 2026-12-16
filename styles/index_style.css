@@ -29,7 +29,6 @@
   display: block;
   top: 60%;
   left: 8%;
-  transform: translate(-110%, 15%);
   z-index: 1;
   h1,
   h2 {
@@ -59,7 +58,7 @@
   margin: var(--space-3) 0px;
   text-align: center;
   .pstor {
-    color: var(--color-darkdarkblue);
+    color: var(--color-pstor);
   }
 }
 /* vi er gode til sektion */
@@ -84,6 +83,7 @@
   padding: 30px 15px;
   border-radius: 15px;
   width: 330px;
+  color: var(--color-darkblue);
   img {
     width: 129px;
   }
@@ -142,7 +142,7 @@
 .an-sektion {
   margin: var(--space-2) var(--space-3);
   .pstor {
-    color: var(--color-bluegray);
+    color: var(--color-pstorbg);
   }
   @media (width < 800px) {
     margin: var(--space-2) var(--space-1);

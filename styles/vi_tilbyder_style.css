@@ -14,7 +14,11 @@
 
 .h2-overskrift {
   margin-top: 3rem;
+  .pstor {
+    color: var(--color-pstorbg);
+  }
 }
+
 .ydelser {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -32,6 +36,7 @@
   margin: 1rem;
   padding: 7px 10px;
   border-radius: 5px;
+  color: var(--color-sort);
 }
 .ekstrabillede {
   width: 100%;
@@ -59,10 +64,10 @@ summary:hover p {
   display: grid;
   grid-template-columns: 60% auto;
   gap: 40px;
-  background: #363d70;
+  background: var(--color-bluegray);
   border-radius: 15px;
   padding: 30px;
-  color: white;
+  color: var(--color-hvid);
   interpolate-size: allow-keywords;
   margin-bottom: 4rem;
   @media (width < 800px) {

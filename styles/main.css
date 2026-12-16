@@ -26,7 +26,7 @@ html {
   --color-page: light-dark(#fafcfe, #0c111b);
   --color-normtext: light-dark(#0c111b, #fafcfe);
   --color-darkblue: #0b2958;
-  --color-darkdarkblue: light-dark(#081d3d, #86b6ea);
+  --color-darkdarkblue: #081d3d;
   --color-darklightblue: #608fd5;
   --color-sort: #0c111b;
   --color-hvid: #fafcfe;
@@ -36,6 +36,8 @@ html {
   --color-lightcta: #ffa731;
   --color-darkcta: #ef8820;
   --color-darkmode: light-dark(#86b6ea, #2f466f);
+  --color-pstor: light-dark(#081d3d, #86b6ea);
+  --color-pstorbg: light-dark(#2f466f, #608fd5);
 
   --space-05: 0.5rem;
   --space-1: 1rem;
