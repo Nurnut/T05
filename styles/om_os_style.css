@@ -94,20 +94,28 @@
 
 /* Børsen Gazelle */
 .Gazelle-layout {
-  display: grid;
-  grid-template-columns: 1fr, 1fr;
+  display: flex;
+  flex-direction: row;
   gap: 40px;
   align-items: center;
-  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
 }
 
-.Gazelle-text {
-  padding: 20px;
+.Gazelle-text,
+.Gazelle-billede {
+  flex: 1, 60%;
 }
 
-#Gazelle-img {
+.Gazelle-text p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.Gazelle-billede img {
   width: 100%;
-  height: 400px;
-  object-fit: cover;
-  display: flex;
+  height: auto;
+  border-radius: 12px;
+  display: block;
 }
