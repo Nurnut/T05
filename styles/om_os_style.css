@@ -11,11 +11,12 @@
   height: 450px;
   object-fit: cover;
   display: block;
+  filter: brightness(80%);
 }
 
 /* hvem er vi sektion */
 .hvem-er-vi {
-  margin: var(--space-1) 0;
+  margin: var(--space-3) 0 var(--space-05);
   .pstor {
     color: var(--color-bluegray);
   }
@@ -25,10 +26,12 @@
 .mekanikerne-layout {
   display: flex;
   flex-direction: row;
-  flex-template-columns: 1fr, 1fr, 1fr, 1fr;
   gap: 20px;
   max-width: 1200px;
-  margin: var(--space-1) auto;
+  margin: var(--space-05) auto;
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 
 .mekaniker {
@@ -49,10 +52,13 @@
   display: flex;
   align-items: stretch;
   max-width: 1000px;
-  margin: var(--space-2) auto;
+  margin: var(--space-3) auto;
   background-color: var(--color-lightlightblue);
   border-radius: 12px;
   overflow: hidden;
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 
 .citat-text {
@@ -74,6 +80,8 @@
   min-height: 280px;
   object-fit: cover;
   display: block;
+  padding: 1.5rem;
+  border-radius: 12px;
 }
 
 /* video sektion */
@@ -111,11 +119,10 @@
   max-width: 1200px;
   margin: 40px auto;
   padding: 0 20px;
-}
-
-.Gazelle-text,
-.Gazelle-billede {
-  flex: 1, 60%;
+  margin: var(--space-3) 0;
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 
 .Gazelle-text p {
