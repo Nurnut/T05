@@ -84,6 +84,7 @@
 
 /* video sektion */
 .video-sektion {
+  grid-column: 2;
   margin: var(--space-1) auto;
   padding: 0 15px;
   text-align: center;
@@ -103,6 +104,9 @@ div {
   overflow: hidden;
   position: relative;
   margin: 0 auto;
+  @media (width < 800px) {
+    width: auto;
+  }
 }
 
 .video-boks iframe {
