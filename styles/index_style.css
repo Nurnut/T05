@@ -217,3 +217,28 @@
     font-size: 50px;
   }
 }
+/* scroll animation */
+@keyframes scrollLeft {
+  from {
+    translate: -150% 0;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+.scroll-left {
+  animation: scrollLeft 1s ease-out both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 45%;
+}
+
+@media (width < 800px) {
+  .scroll-left {
+    animation: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-left {
+    animation: none;
+  }
+}
