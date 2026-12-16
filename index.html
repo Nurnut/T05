@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="./styles/index_style.css" />
   </head>
   <body>
-    <header class="site-header" id="op">
+    <header class="site-header">
       <div class="header-content">
         <a href="./index.html"><img src="indhold/img/logo.webp" alt="MB Auto CPH logo" class="site-logo" /></a>
         <nav class="site-nav">
@@ -41,9 +41,8 @@
         </nav>
       </div>
     </header>
-
     <main>
-      <div class="hero-vid">
+      <div class="hero-vid" id="op">
         <video autoplay loop muted playsinline preload="auto"><source src="./indhold/herovid.mp4" /></video>
       </div>
       <div class="hero-text">
@@ -66,14 +65,14 @@
         </div>
       <button class="eller-knap"><a href="/vi_tilbyder.html"> Hvad vi ellers tilbyder</a></button>
       </section>
-      <section class="sermi-sektion">
+      <section class="sermi-sektion" id="ned">
         <div>
           <h2>Vi er SERMI-certifikeret</h2>
           <p class="pstor">Vores SERMI-certificering giver os adgang til sikkerhedsrelaterede oplysninger fra bilproducenterne. Det gør os i stand til at udføre avanceret arbejde med blandt andet bilnøgler og startspærre.</p>
           <button class="sbutton"><a href="vi_tilbyder.html#sermi">Vores certifikationer</a> </button>
         </div>
       </section>
-      <section class="an-sektion" id="ned">
+      <section class="an-sektion">
         <div>
         <h2>Læs vores anmeldelser</h2>
         <p class="pstor">Vi sætter stor pris på vores kunders feedback. Se hvad andre kunder synes om deres oplevelse hos MB Auto CPH.</p>
@@ -133,8 +132,8 @@
       <div class="ringnu">
         <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap" /></a>
       </div>
-      <div class="pil-ned"><a href="index.html#ned">&#10095;</a></div>
-      <div class="pil-op"><a href="index.html#op">&#10094;</a></div>
+      <div><a href="index.html#ned" class="pil-ned" aria-label="Scroll til bunden">&#10095;</a></div>
+      <div class="footer-pil"><a href="index.html#op" class="pil-op" aria-label="Scroll til toppen">&#10094;</a></div>
     </main>
     <footer class="site-footer">
       <div class="footer-content">
@@ -158,8 +157,7 @@
               Nyholms Allé 30A <br />
               2610 Rødovre
             </p>
-          </div></a
-        >
+          </div></a>
         <div class="footer-links">
           <h4>Åbningstider</h4>
           <p>Mandag – Fredag: 08:30-16:30 <br />Lørdag: 10:00-14:00 <br />Søndag: Lukket</p>

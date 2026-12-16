@@ -10,6 +10,7 @@ html {
   interpolate-size: allow-keywords;
   -webkit-font-smoothing: antialiased;
   line-height: 1.4;
+  scroll-behavior: smooth;
 }
 body {
   margin: 0;
@@ -344,14 +345,18 @@ button {
 /* pil op og pil ned */
 .pil-op,
 .pil-ned {
-  writing-mode: vertical-rl;
-  text-orientation: mixed;
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  font-size: 50px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
   text-align: center;
   transition: 0.5s ease;
   opacity: 0.5;
+  z-index: 100000;
 }
 .pil-ned:hover,
 .pil-op:hover {

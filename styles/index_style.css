@@ -7,6 +7,7 @@
   margin-top: -3rem;
   filter: saturate(170%) brightness(50%);
   z-index: -1;
+  position: relative;
   @media (width < 800px) {
     video {
       width: 100%;
@@ -111,6 +112,7 @@
   margin: var(--space-3) 0;
   grid-column: 1 / -1;
   background-color: var(--color-bluegray);
+  position: relative;
   div {
     text-align: center;
     margin: 45px 5rem;
@@ -245,18 +247,19 @@
 }
 /* pil op og ned */
 .pil-op {
-  bottom: -194%;
-  a {
-    color: var(--color-sort);
-    font-size: 50px;
-  }
+  bottom: 30px;
+  position: absolute;
+  color: var(--color-sort);
+  font-size: 50px;
 }
 .pil-ned {
-  bottom: 20px;
-  a {
-    color: var(--color-hvid);
-    font-size: 50px;
-  }
+  bottom: 30px;
+  color: var(--color-hvid);
+  font-size: 50px;
+}
+.footer-pil {
+  position: relative;
+  height: var(--space-3);
 }
 /* Scroll animation */
 @keyframes scrollLeft {
