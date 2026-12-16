@@ -77,7 +77,7 @@ summary:hover p {
 }
 
 .accordion-box {
-  width: 350px;
+  max-width: 350px;
 }
 
 .sermi-box {
@@ -89,6 +89,7 @@ summary:hover p {
 .sermi-accordion {
   display: grid;
   height: max-content;
+  min-width: 300px;
 }
 details {
   background: var(--color-hvid);
