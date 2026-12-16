@@ -20,6 +20,11 @@
     grid-template-columns: repeat(3, 1fr);
     margin-top: 1rem;
     margin-bottom: 4rem;
+    @media (width < 800px) {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+}
 }
 
 
@@ -37,11 +42,6 @@
       border-radius: 5px;
 }
 
-.sermi{
-interpolate-size: allow-keywords;
-margin-bottom: 4rem;
-}
-
 ::details-content {
   height: 0;
   overflow: clip;
@@ -56,10 +56,6 @@ summary:hover p {
   height: auto;
 }
 
-@media screen and (max-width: 700px) {
-    
-}
-
 .sermi{
   display:grid;
   grid-template-columns: 60% auto;
@@ -68,6 +64,13 @@ summary:hover p {
   border-radius:15px;
   padding:30px;
   color:white;
+  interpolate-size: allow-keywords;
+margin-bottom: 4rem;
+    @media (width < 800px) {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
 }
 
 .text-box{
