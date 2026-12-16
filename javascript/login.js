@@ -121,16 +121,24 @@ function myFunction(x) {
 // dark mode
 const html = document.querySelector("html");
 const toggleSwitch = document.querySelector("#theme-toggle");
+const prisImage = document.querySelector("#pris-img");
 
+function updatePrisImg(isDark) {
+  if (prisImage) {
+    prisImage.src = isDark ? "indhold/img/pris-hvid.png" : "indhold/img/pris.png";
+  }
+}
 function handleThemeChange() {
   const isDark = toggleSwitch.checked;
   html.classList.toggle("dark", isDark);
   localStorage.setItem("isDarkMode", isDark);
+  updatePrisImg(isDark);
 }
 function getSavedTheme() {
   const isDark = localStorage.getItem("isDarkMode") === "true";
   html.classList.toggle("dark", isDark);
   toggleSwitch.checked = isDark;
+  updatePrisImg(isDark);
 }
 getSavedTheme();
 toggleSwitch?.addEventListener("change", handleThemeChange);
