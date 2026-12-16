@@ -87,21 +87,25 @@
 
 /* video sektion */
 .video-sektion {
-  max-width: 800px;
   margin: var(--space-1) auto;
   padding: 0 15px;
   text-align: center;
+}
+div {
   .pstor {
     color: var(--color-bluegray);
     margin-bottom: var(--space-1);
+    max-width: 200ch;
   }
 }
-
 .video-boks {
-  width: 100%;
+  width: 800px;
+  max-width: 100%;
   aspect-ratio: 16 / 9;
   border-radius: 12px;
   overflow: hidden;
+  position: relative;
+  margin: 0 auto;
 }
 
 .video-boks iframe {
