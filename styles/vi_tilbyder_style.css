@@ -166,7 +166,7 @@ details p {
 .pil-op {
   bottom: 30px;
   position: absolute;
-  color: var(--color-sort);
+  color: var(--color-normtext);
   font-size: 50px;
 }
 .pil-ned {
