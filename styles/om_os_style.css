@@ -58,6 +58,7 @@
   overflow: hidden;
   @media (width < 800px) {
     flex-direction: column;
+    min-width: 300px;
   }
 }
 
