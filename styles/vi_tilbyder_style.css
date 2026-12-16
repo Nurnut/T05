@@ -33,20 +33,17 @@
 }
 
 .sermi{
-  /* Gør det muligt at animere til indholdets naturlige størrelse her. */
 interpolate-size: allow-keywords;
 }
 
 ::details-content {
   height: 0;
-  /* Skjul indhold, der rager ud, og tilføj overgangen her. */
   overflow: clip;
   transition: 0.3s;
   transition-behavior: allow-discrete;
 }
 
 :open::details-content {
-  /* Dette er indholdets højde, når sektionen er åben. */
   height: auto;
 }
 summary:hover p {
@@ -56,26 +53,15 @@ summary:hover p {
 @media screen and (max-width: 700px) {
     
 }
-/* .container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-.cards {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-} */
 
 .sermi{
-  display:flex;
-    justify-content:space-between;
-    gap:40px;
-    background:#363d70;
-    border-radius:15px;
-    padding:30px;
-    color:white;
-    max-width:1000px;
+  display:grid;
+  grid-template-columns: 60% auto;
+  gap:40px;
+  background:#363d70;
+  border-radius:15px;
+  padding:30px;
+  color:white;
 }
 
 .text-box{
@@ -86,27 +72,55 @@ summary:hover p {
     width:350px;
 }
 
+.sermi-box{
+h2{
+  margin-bottom: 12px;
+}
+}
+
+.sermi-accordion{
+    display: grid;
+    height: max-content;
+}
 details{
-    background:#f4f4f4;
+    background:var(--color-hvid);
     color:black;
     border-radius:10px;
     margin-bottom:15px;
     overflow:hidden;
 }
+.content{
+    padding:15px 0 0; 
+    p{
+    font-weight: 500;
 
+    }
+}
 summary{
     list-style:none;
+    padding: 15px 20px;
     cursor:pointer;
-    padding:20px;
-    font-weight:600;
+      font-family: "Kantumruy Pro", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: normal;
+    background:var(--color-lightlightblue);
+  align-items: center;;
 }
-
+summary::marker{
+    display: none;
+}
+summary::after{
+content: "⮟";
+    float:right;
+    transition: transform 0.7s ease;
+}
+:open summary::after{
+    transform: rotate(180deg);
+}
 details p{
     padding:0 20px 20px;
     margin:0;
 }
 
-summary::-webkit-details-marker{
-    display:none;
-}
 
