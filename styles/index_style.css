@@ -261,6 +261,10 @@
   position: relative;
   height: var(--space-3);
 }
+.hero-pil {
+  position: relative;
+  height: var(--space-05);
+}
 /* Scroll animation */
 @keyframes scrollLeft {
   from {
