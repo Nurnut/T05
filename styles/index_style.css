@@ -52,6 +52,9 @@
   margin: var(--space-1) 0;
   display: flex;
   gap: var(--space-1);
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 .godecards {
   background-color: var(--color-lightlightblue);
@@ -232,14 +235,14 @@
   animation: scrollLeft 5s ease-out both;
   animation-timeline: view();
   animation-range: entry 10% entry 120%;
-  @media (width < 800px) {
-    .scroll-left {
-      animation: none;
-    }
+}
+@media (width < 800px) {
+  .scroll-left {
+    animation: none;
   }
-  @media (prefers-reduced-motion: reduce) {
-    .scroll-left {
-      animation: none;
-    }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-left {
+    animation: none;
   }
 }

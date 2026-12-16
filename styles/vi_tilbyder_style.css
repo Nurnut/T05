@@ -1,45 +1,44 @@
 .heromero {
-    grid-column: 1 / -1;
-    width: 100%;
-    max-height: 450px;
-    overflow: hidden;
+  grid-column: 1 / -1;
+  width: 100%;
+  max-height: 450px;
+  overflow: hidden;
 }
 
 .heromero img {
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
-    display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
 }
 
 .h2-overskrift {
-    margin-top: 3rem;
-  }
+  margin-top: 3rem;
+}
 .ydelser {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin-top: 1rem;
-    margin-bottom: 4rem;
-    @media (width < 800px) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 1rem;
+  margin-bottom: 4rem;
+  @media (width < 800px) {
     display: grid;
     grid-template-columns: 1fr;
     gap: 0;
-}
+  }
 }
 
-
-.ybox{
-    background-color:var(--color-lightlightblue);
-    margin: 1rem;
-    padding:7px 10px;
-    border-radius: 5px;
+.ybox {
+  background-color: var(--color-lightlightblue);
+  margin: 1rem;
+  padding: 7px 10px;
+  border-radius: 5px;
 }
-.ekstrabillede{
-    width: 100%;
-    height: 490px;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-      border-radius: 5px;
+.ekstrabillede {
+  width: 100%;
+  height: 490px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
 }
 
 ::details-content {
@@ -56,80 +55,79 @@ summary:hover p {
   height: auto;
 }
 
-.sermi{
-  display:grid;
+.sermi {
+  display: grid;
   grid-template-columns: 60% auto;
-  gap:40px;
-  background:#363d70;
-  border-radius:15px;
-  padding:30px;
-  color:white;
+  gap: 40px;
+  background: #363d70;
+  border-radius: 15px;
+  padding: 30px;
+  color: white;
   interpolate-size: allow-keywords;
-margin-bottom: 4rem;
-    @media (width < 800px) {
+  margin-bottom: 4rem;
+  @media (width < 800px) {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
-}
-}
-
-.text-box{
-    flex:1;
+  }
 }
 
-.accordion-box{
-    width:350px;
+.text-box {
+  flex: 1;
 }
 
-.sermi-box{
-h2{
-  margin-bottom: 12px;
-}
+.accordion-box {
+  width: 350px;
 }
 
-.sermi-accordion{
-    display: grid;
-    height: max-content;
+.sermi-box {
+  h2 {
+    margin-bottom: 12px;
+  }
 }
-details{
-    background:var(--color-hvid);
-    color:black;
-    border-radius:10px;
-    margin-bottom:15px;
-    overflow:hidden;
+
+.sermi-accordion {
+  display: grid;
+  height: max-content;
 }
-.content{
-    padding:15px 0 0; 
-    p{
+details {
+  background: var(--color-hvid);
+  color: black;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+.content {
+  padding: 15px 0 0;
+  p {
     font-weight: 500;
-
-    }
+  }
 }
-summary{
-    list-style:none;
-    padding: 15px 20px;
-    cursor:pointer;
-      font-family: "Kantumruy Pro", sans-serif;
+summary {
+  list-style: none;
+  padding: 15px 20px;
+  cursor: pointer;
+  font-family: "Kantumruy Pro", sans-serif;
   font-size: 20px;
   font-weight: 700;
   font-style: normal;
-    background:var(--color-lightlightblue);
-  align-items: center;;
+  background: var(--color-lightlightblue);
+  align-items: center;
 }
-summary::marker{
-    display: none;
+summary::marker {
+  display: none;
 }
-summary::after{
-content: "⮟";
-    float:right;
-    transition: transform 0.7s ease;
+summary::after {
+  content: "⮟";
+  float: right;
+  transition: transform 0.7s ease;
 }
-:open summary::after{
-    transform: rotate(180deg);
+:open summary::after {
+  transform: rotate(180deg);
 }
-details p{
-    padding:0 20px 20px;
-    margin:0;
+details p {
+  padding: 0 20px 20px;
+  margin: 0;
 }
 
 /* Scroll animation */
@@ -147,16 +145,14 @@ details p{
   animation: scrollInd 5s ease-out both;
   animation-timeline: view();
   animation-range: entry 30% entry 120%;
-  @media (width < 800px) {
-    .scroll-ind {
-      animation: none;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .scroll-ind {
-      animation: none;
-    }
+}
+@media (width < 800px) {
+  .scroll-ind {
+    animation: none;
   }
 }
-
-
+@media (prefers-reduced-motion: reduce) {
+  .scroll-ind {
+    animation: none;
+  }
+}
