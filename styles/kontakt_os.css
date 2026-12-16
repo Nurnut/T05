@@ -1,8 +1,20 @@
-.hero-image {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+.hero-container img {
+  width: 100%;
+  height: 450px;
+  filter: brightness(0.8);
+  object-fit: cover;
+  display: block;
+}
+
+.hero-container {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
   overflow: hidden;
 }
+
 .kontakt-info-content {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -53,11 +65,11 @@
   transition: transform 0.2s ease;
 }
 .kontakt-boks i {
-  font-size: 32px;
+  font-size: 65px;
   color: var(--color-darkblue);
-  width: 75px;
-  height: 75px;
-  border: 2.5px solid var(--color-darkblue);
+  width: 110px;
+  height: 110px;
+  border: 4.5px solid var(--color-darkblue);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -76,7 +88,7 @@
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: inherit;
-  background-image: url(../indhold/img/kontaktosformularbilled.png);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../indhold/img/kontaktosformularbilled.png);
   background-size: cover;
   background-position: center;
   padding-block: 60px;
@@ -263,4 +275,12 @@
     color: var(--color-hvid);
     font-size: 50px;
   }
+}
+.pstorform {
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: normal;
+  color: white;
+  padding-bottom: 20px;
 }
