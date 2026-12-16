@@ -217,28 +217,29 @@
     font-size: 50px;
   }
 }
-/* scroll animation */
+/* Scroll animation */
 @keyframes scrollLeft {
   from {
-    translate: -150% 0;
+    transform: translateX(-150px);
+    opacity: 0;
   }
   to {
-    translate: 0 0;
+    transform: translateX(0);
+    opacity: 1;
   }
 }
 .scroll-left {
-  animation: scrollLeft 1s ease-out both;
+  animation: scrollLeft 5s ease-out both;
   animation-timeline: view();
-  animation-range: entry 0% entry 45%;
-}
-
-@media (width < 800px) {
-  .scroll-left {
-    animation: none;
+  animation-range: entry 10% entry 120%;
+  @media (width < 800px) {
+    .scroll-left {
+      animation: none;
+    }
   }
-}
-@media (prefers-reduced-motion: reduce) {
-  .scroll-left {
-    animation: none;
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-left {
+      animation: none;
+    }
   }
 }
