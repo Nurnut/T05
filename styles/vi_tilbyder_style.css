@@ -12,12 +12,17 @@
     display: block;
 }
 
+.h2-overskrift {
+    margin-top: 3rem;
+  }
 .ydelser {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
-    margin-top: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 4rem;
 }
+
+
 .ybox{
     background-color:var(--color-lightlightblue);
     margin: 1rem;
@@ -34,6 +39,7 @@
 
 .sermi{
 interpolate-size: allow-keywords;
+margin-bottom: 4rem;
 }
 
 ::details-content {
@@ -121,6 +127,33 @@ content: "⮟";
 details p{
     padding:0 20px 20px;
     margin:0;
+}
+
+/* Scroll animation */
+@keyframes scrollInd {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.scroll-ind {
+  animation: scrollInd 5s ease-out both;
+  animation-timeline: view();
+  animation-range: entry 30% entry 120%;
+  @media (width < 800px) {
+    .scroll-ind {
+      animation: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-ind {
+      animation: none;
+    }
+  }
 }
 
 

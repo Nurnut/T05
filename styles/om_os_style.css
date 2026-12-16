@@ -152,7 +152,7 @@
 .scroll-ind {
   animation: scrollInd 5s ease-out both;
   animation-timeline: view();
-  animation-range: entry 10% entry 120%;
+  animation-range: entry 30% entry 120%;
   @media (width < 800px) {
     .scroll-ind {
       animation: none;
