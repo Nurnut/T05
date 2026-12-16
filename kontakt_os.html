@@ -44,112 +44,108 @@
         </nav>
       </div>
     </header>
+    <main>
+      <div class="hero-container" id="top">
+        <img src="indhold/img/hb-kontaktos.png" alt="Kontakt os" />
+      </div>
+      <div class="hero-pil"><a href="kontakt_os.html#ned" class="pil-ned" aria-label="Scroll til bunden">&#10095;</a></div>
+      <section class="kontakt-info">
+        <div class="kontakt-info-content">
+          <div class="kontakt-tekst">
+            <h2>Kontakt os</h2>
 
-    <body>
-      <main>
-        <div class="hero-container" id="top">
-          <img src="indhold/img/hb-kontaktos.png" alt="Kontakt os" />
-        </div>
-        <div class="hero-pil"><a href="kontakt_os.html#ned" class="pil-ned" aria-label="Scroll til bunden">&#10095;</a></div>
-        <section class="kontakt-info">
-          <div class="kontakt-info-content">
-            <div class="kontakt-tekst">
-              <h2>Kontakt os</h2>
+            <p class="pstor">Vi er hurtigere til at svare telefonen end vores mails, derfor ville vi klart anbefale at ringe til os før i sender en mail.</p>
 
-              <p class="pstor">Vi er hurtigere til at svare telefonen end vores mails, derfor ville vi klart anbefale at ringe til os før i sender en mail.</p>
+            <p class="pstor">
+              Vores telefon er åben:
+              <br />
+              Mandag - Fredag: 8:30 - 17:00
+              <br />
+              Lørdag: 10:00 - 14:00
+            </p>
 
-              <p class="pstor">
-                Vores telefon er åben:
-                <br />
-                Mandag - Fredag: 8:30 - 17:00
-                <br />
-                Lørdag: 10:00 - 14:00
-              </p>
+            <p class="pstor">Vi garanterer gode priser!</p>
 
-              <p class="pstor">Vi garanterer gode priser!</p>
+            <div class="kontakt-bokse">
+              <a href="tel:+4526311408" class="kontakt-boks">
+                <i class="fa-solid fa-phone"></i>
+                <h4>Ring til os</h4>
+                <p class="pstor">+45 2631 1408</p>
+              </a>
 
-              <div class="kontakt-bokse">
-                <a href="tel:+4526311408" class="kontakt-boks">
-                  <i class="fa-solid fa-phone"></i>
-                  <h4>Ring til os</h4>
-                  <p class="pstor">+45 2631 1408</p>
-                </a>
-
-                <a href="mailto:kontakt@mbautocph.dk" class="kontakt-boks">
-                  <i class="fa-regular fa-envelope"></i>
-                  <h4>Skriv til os</h4>
-                  <p class="pstor">kontakt@mbautocph.dk</p>
-                </a>
-              </div>
-            </div>
-
-            <div class="kontakt-billede">
-              <img src="indhold/img/kontaktosekstra.png" alt="Mekaniker arbejder på bil" />
+              <a href="mailto:kontakt@mbautocph.dk" class="kontakt-boks">
+                <i class="fa-regular fa-envelope"></i>
+                <h4>Skriv til os</h4>
+                <p class="pstor">kontakt@mbautocph.dk</p>
+              </a>
             </div>
           </div>
-        </section>
 
-        <div class="toggle">
-          <label>
-            <span class="visually-hidden"></span>
-            <input id="theme-toggle" type="checkbox" />
-          </label>
-        </div>
-        <div class="ringnu">
-          <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap" /></a>
-        </div>
-        <section class="spoergsmaal-sektion" id="ned">
-          <div class="spoergsmaal-container">
-            <h2>Har du et spørgsmål?</h2>
-            <p class="pstorform">Udfyld formularen, så prøver vi at vende tilbage til dig så hurtigt som muligt</p>
-
-            <form class="kontakt-formular">
-              <input type="text" name="navn" placeholder="Navn" required />
-
-              <input type="tel" name="telefon" placeholder="Telefonnummer" required />
-              <div class="kunde-type-boks">
-                <label class="radio-label">
-                  <input type="radio" name="kundetype" value="privat" checked />
-                  Privat kunde
-                </label>
-                <label class="radio-label">
-                  <input type="radio" name="kundetype" value="erhverv" />
-                  Erhvervskunde
-                </label>
-              </div>
-
-              <input type="email" name="email" placeholder="E-mail" required />
-
-              <input type="text" name="emne" placeholder="Emne" required />
-
-              <textarea name="besked" rows="5" placeholder="Besked" required></textarea>
-
-              <button type="submit" class="send-knap">Send</button>
-              <p id="bekraeftelse" class="bekraeftelse-besked" hidden>Tak for din besked! Vi vender tilbage til dig hurtigst muligt.</p>
-            </form>
+          <div class="kontakt-billede">
+            <img src="indhold/img/kontaktosekstra.png" alt="Mekaniker arbejder på bil" />
           </div>
-        </section>
-        <script>
-          document.querySelector('input[name="navn"]').addEventListener("input", function () {
-            this.value = this.value.replace(/[^A-Za-zÆØÅæøå\s\-]/g, "");
-          });
+        </div>
+      </section>
 
-          document.querySelector('input[name="telefon"]').addEventListener("input", function () {
-            this.value = this.value.replace(/[^0-9\s\+\-]/g, "");
-          });
+      <div class="toggle">
+        <label>
+          <span class="visually-hidden"></span>
+          <input id="theme-toggle" type="checkbox" />
+        </label>
+      </div>
+      <div class="ringnu">
+        <a href="tel:+4526311408"><img src="indhold/img/ringnu_knap.webp" alt="ring knap" /></a>
+      </div>
+      <section class="spoergsmaal-sektion" id="ned">
+        <div class="spoergsmaal-container">
+          <h2>Har du et spørgsmål?</h2>
+          <p class="pstorform">Udfyld formularen, så prøver vi at vende tilbage til dig så hurtigt som muligt</p>
 
-          document.querySelector(".kontakt-formular").addEventListener("submit", function (event) {
-            event.preventDefault();
+          <form class="kontakt-formular">
+            <input type="text" name="navn" placeholder="Navn" required />
 
-            document.getElementById("bekraeftelse").hidden = false;
+            <input type="tel" name="telefon" placeholder="Telefonnummer" required />
+            <div class="kunde-type-boks">
+              <label class="radio-label">
+                <input type="radio" name="kundetype" value="privat" checked />
+                Privat kunde
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="kundetype" value="erhverv" />
+                Erhvervskunde
+              </label>
+            </div>
 
-            this.reset();
-          });
-        </script>
-        <div class="footer-pil"><a href="kontakt_os.html#top" class="pil-op" aria-label="Scroll til toppen">&#10094;</a></div>
-      </main>
-    </body>
+            <input type="email" name="email" placeholder="E-mail" required />
 
+            <input type="text" name="emne" placeholder="Emne" required />
+
+            <textarea name="besked" rows="5" placeholder="Besked" required></textarea>
+
+            <button type="submit" class="send-knap">Send</button>
+            <p id="bekraeftelse" class="bekraeftelse-besked" hidden>Tak for din besked! Vi vender tilbage til dig hurtigst muligt.</p>
+          </form>
+        </div>
+      </section>
+      <script>
+        document.querySelector('input[name="navn"]').addEventListener("input", function () {
+          this.value = this.value.replace(/[^A-Za-zÆØÅæøå\s\-]/g, "");
+        });
+
+        document.querySelector('input[name="telefon"]').addEventListener("input", function () {
+          this.value = this.value.replace(/[^0-9\s\+\-]/g, "");
+        });
+
+        document.querySelector(".kontakt-formular").addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          document.getElementById("bekraeftelse").hidden = false;
+
+          this.reset();
+        });
+      </script>
+      <div class="footer-pil"><a href="kontakt_os.html#top" class="pil-op" aria-label="Scroll til toppen">&#10094;</a></div>
+    </main>
     <footer class="site-footer">
       <div class="footer-content">
         <div class="logo-map">

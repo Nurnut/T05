@@ -174,3 +174,23 @@ div {
     animation: none;
   }
 }
+/* pil op og ned */
+.pil-op {
+  bottom: 30px;
+  position: absolute;
+  color: var(--color-sort);
+  font-size: 50px;
+}
+.pil-ned {
+  bottom: 30px;
+  color: var(--color-hvid);
+  font-size: 50px;
+}
+.footer-pil {
+  position: relative;
+  height: var(--space-3);
+}
+.hero-pil {
+  position: relative;
+  height: var(--space-05);
+}
