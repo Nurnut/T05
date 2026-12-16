@@ -55,7 +55,7 @@
   overflow: hidden;
   @media (width < 800px) {
     flex-direction: column;
-    max-width: 450px;
+    max-width: 300px;
   }
 }
 
@@ -66,6 +66,11 @@
   flex-direction: column;
   justify-content: center;
   color: var(--color-darkblue);
+  @media (width < 800px) {
+    .pcitat {
+      font-size: 30px;
+    }
+  }
 }
 
 .citat-billede {
