@@ -185,6 +185,8 @@
 /* selve anmeldelser carusellen */
 .anmeldelse-carosel {
   margin-top: var(--space-2);
+  position: relative;
+  padding: 0 50px;
   a {
     color: var(--color-normtext);
   }
@@ -203,20 +205,21 @@
 .next {
   cursor: pointer;
   position: absolute;
-  top: 260%;
-  right: 52%;
-  width: auto;
+  top: 50%;
+  transform: translateY(-50%);
   color: var(--color-darkblue);
-  opacity: 0.8;
+  opacity: 80%;
   font-weight: bold;
   font-size: 40px;
   transition: 0.3s ease;
   user-select: none;
   z-index: 100;
 }
+.prev {
+  left: 5px;
+}
 .next {
-  right: 8%;
-  border-radius: 50px;
+  right: 5px;
 }
 .prev:hover,
 .next:hover {
@@ -224,7 +227,6 @@
   opacity: 1;
 }
 .dots {
-  margin-top: -3rem;
   text-align: center;
 }
 .dot {
