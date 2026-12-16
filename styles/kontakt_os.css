@@ -106,14 +106,17 @@
   text-align: center;
 }
 
+.pstorform {
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--color-hvid);
+}
+
 .spoergsmaal-container h2 {
   color: var(--color-hvid);
   margin-bottom: 8px;
-}
-
-.spoergsmaal-undertekst {
-  color: var(--color-hvid);
-  margin-bottom: 30px;
 }
 
 .kontakt-formular {
@@ -264,26 +267,23 @@
     max-width: 100%;
   }
 }
-/* pil op og pil ned */
+/* pil op og ned */
 .pil-op {
-  bottom: -166%;
-  a {
-    color: var(--color-hvid);
-    font-size: 50px;
-  }
+  bottom: 20px;
+  position: absolute;
+  color: var(--color-hvid);
+  font-size: 50px;
 }
 .pil-ned {
-  bottom: -3%;
-  a {
-    color: var(--color-hvid);
-    font-size: 50px;
-  }
+  bottom: 30px;
+  color: var(--color-hvid);
+  font-size: 50px;
 }
-.pstorform {
-  font-family: "Kantumruy Pro", sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  font-style: normal;
-  color: white;
-  padding-bottom: 20px;
+.footer-pil {
+  position: relative;
+  /* height: var(--space-05); */
+}
+.hero-pil {
+  position: relative;
+  height: var(--space-05);
 }
