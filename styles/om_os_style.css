@@ -1,3 +1,4 @@
+/* Hero sektion */
 .hero_om-os {
   grid-column: 1 / -1;
   width: 100%;
@@ -10,16 +11,27 @@
   height: 450px;
   object-fit: cover;
   display: block;
+  filter: brightness(80%);
+}
+
+/* hvem er vi sektion */
+.hvem-er-vi {
+  margin: var(--space-3) 0 var(--space-05);
+  .pstor {
+    color: var(--color-bluegray);
+  }
 }
 
 /*Mekanikerne sektion*/
 .mekanikerne-layout {
   display: flex;
   flex-direction: row;
-  flex-template-columns: 1fr, 1fr, 1fr, 1fr;
   gap: 20px;
   max-width: 1200px;
-  margin: 0 auto;
+  margin: var(--space-05) auto;
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 
 .mekaniker {
@@ -36,48 +48,119 @@
 }
 
 /* citat boks */
-.citat_layout {
-  display: grid;
-  grid-template-columns: 1fr, 1fr;
-  gap: 40px;
-  align-items: center;
-  width: 100%;
+.citat-boks {
+  display: flex;
+  align-items: stretch;
+  max-width: 1000px;
+  margin: var(--space-3) auto;
   background-color: var(--color-lightlightblue);
+  border-radius: 12px;
+  overflow: hidden;
+  @media (width < 800px) {
+    flex-direction: column;
+    min-width: 300px;
+  }
 }
 
 .citat-text {
-  padding: 20px;
-}
-
-.citat-img {
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
+  flex: 1;
+  padding: 40px;
   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--color-darkblue);
 }
 
-.video-container {
-  position: relative;
+.citat-billede {
+  flex: 1;
+}
+
+.citat-billede img {
   width: 100%;
   height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  display: block;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+/* video sektion */
+.video-sektion {
+  max-width: 800px;
+  margin: var(--space-1) auto;
+  padding: 0 15px;
+  text-align: center;
+  .pstor {
+    color: var(--color-bluegray);
+    margin-bottom: var(--space-1);
+  }
+}
+
+.video-boks {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-boks iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
 }
 
 /* Børsen Gazelle */
 .Gazelle-layout {
-  display: grid;
-  grid-template-columns: 1fr, 1fr;
+  display: flex;
+  flex-direction: row;
   gap: 40px;
   align-items: center;
-  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin: var(--space-3) 0;
+  @media (width < 800px) {
+    flex-direction: column;
+  }
 }
 
-.Gazelle-text {
-  padding: 20px;
+.Gazelle-text p {
+  margin-top: 0;
+  margin-bottom: 16px;
 }
 
-#Gazelle-img {
+.Gazelle-billede img {
   width: 100%;
-  height: 400px;
-  object-fit: cover;
-  display: flex;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Scroll animation */
+@keyframes scrollInd {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.scroll-ind {
+  animation: scrollInd 5s ease-out both;
+  animation-timeline: view();
+  animation-range: entry 10% entry 120%;
+  @media (width < 800px) {
+    .scroll-ind {
+      animation: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-ind {
+      animation: none;
+    }
+  }
 }
