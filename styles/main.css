@@ -26,7 +26,7 @@ html {
   --color-page: light-dark(#fafcfe, #0c111b);
   --color-normtext: light-dark(#0c111b, #fafcfe);
   --color-darkblue: #0b2958;
-  --color-darkdarkblue: #081d3d;
+  --color-darkdarkblue: light-dark(#081d3d, #86b6ea);
   --color-darklightblue: #608fd5;
   --color-sort: #0c111b;
   --color-hvid: #fafcfe;

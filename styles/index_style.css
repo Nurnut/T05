@@ -29,7 +29,7 @@
   display: block;
   top: 60%;
   left: 8%;
-  transform: (-110%, 15%);
+  transform: translate(-110%, 15%);
   z-index: 1;
   h1,
   h2 {
