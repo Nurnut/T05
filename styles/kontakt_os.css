@@ -97,7 +97,7 @@
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: inherit;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../indhold/img/kontaktosformularbilled.png);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../indhold/img/kontaktosformularbilled.webp);
   background-size: cover;
   background-position: center;
   padding-block: 60px;

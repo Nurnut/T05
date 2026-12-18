@@ -125,7 +125,7 @@ const prisImage = document.querySelector("#pris-img");
 
 function updatePrisImg(isDark) {
   if (prisImage) {
-    prisImage.src = isDark ? "indhold/img/pris-hvid.png" : "indhold/img/pris.png";
+    prisImage.src = isDark ? "indhold/img/pris-hvid.webp" : "indhold/img/pris.webp";
   }
 }
 function handleThemeChange() {
